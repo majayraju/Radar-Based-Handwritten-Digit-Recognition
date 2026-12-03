@@ -140,7 +140,7 @@ The project report describes the following implementation:
 
 The complete project report is available here:
 
-[`report.pdf`](report.pdf)
+[Download Project Report (PDF)](https://github.com/majayraju/Radar-Based-Handwritten-Digit-Recognition/raw/refs/heads/main/report.pdf)
 
 It includes the project methodology, system architecture,
 implementation, results, limitations, future scope, and references.
